@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Try-Catch Example</title>
+</head>
+<body>
+  <h2>Division by Zero Example</h2>
+
+  <script>
+    try {
+      let numerator = 10;
+      let denominator = 0;
+
+      if (denominator === 0) {
+        
+        throw new Error("Cannot divide by zero!");
+      }
+
+      let result = numerator / denominator;
+      console.log("Result: " + result);
+    } 
+    catch (error) {
+      console.error("Error: " + error.message);
+      alert("Error: " + error.message);
+    }
+    finally {
+      console.log("Program execution complete.");
+    }
+  </script>
+</body>
+</html>

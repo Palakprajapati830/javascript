@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="demo">Hii...</div>
+    <span id="hours">00</span> :
+    <span id="min">00</span> :
+    <span id="snd">00</span>
+    <script>
+        // setTimeout
+        setTimeout(function(){
+            document.getElementById('demo').innerHTML = "HEllo"
+        },3000)
+
+        let count = 0
+        let min = 0
+        let hrs = 0
+
+        setInterval(function(){
+            count++
+            document.getElementById('snd').innerHTML = count
+
+            if(count >= 10){
+                count = 0
+                min++
+                document.getElementById('min').innerHTML = min
+            }
+
+            if(min >= 10){
+                min = 0
+                hrs++
+                document.getElementById('hours').innerHTML = hrs
+            }
+        },1000)
+    </script>
+</body>
+</html>

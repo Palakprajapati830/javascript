@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Arithmetic, Comparison, and Logical Operators</title>
+</head>
+<body>
+  <h2>JavaScript Operators Example</h2>
+
+  <script>
+    // Declare two numbers
+    let a = 20;
+    let b = 10;
+
+    // Arithmetic Operations
+     document.write('<h3> Arithmetic Operations:<h3>');
+     document.write('Addition:'+(a+b)+"<br>");
+     document.write("Subtraction: " + (a - b) + "<br>");
+     document.write("Multiplication: " + (a * b) + "<br>");
+     document.write("Division: " + (a / b) + "<br><br>");
+
+    // Comparison Operations
+    document.write("<h3>Comparison Operations:</h3>");
+    document.write("Are a and b equal? " + (a == b) + "<br>");
+    document.write("Is a greater than b? " + (a > b) + "<br><br>");
+
+    // Logical Operations
+    document.write("<h3>Logical Operations:</h3>");
+    let condition1 = (a > 10);
+    let condition2 = (b < 5);
+    document.write("Both conditions true? " + (condition1 && condition2) + "<br>");
+    document.write("At least one condition true? " + (condition1 || condition2) + "<br>");
+    document.write("Negation of condition1: " + (!condition1) + "<br>");
+  </script>
+
+</body>
+</html>
